@@ -1,0 +1,26 @@
+{
+  "title": "Salsa20 Boolean Circuits: Salsa20/20 (61,097 Gates, 10,392 ANDs, AD=384), Salsa20/12 & HSalsa20",
+  "upload_type": "software",
+  "description": "Fourteen verified zero-NOT {AND, XOR, XNOR} straight-line Boolean circuits for the Salsa20 stream cipher family (Salsa20/20 Block384, pure-{AND,XOR} Salsa20/20 State512, eSTREAM Portfolio Profile 1 Salsa20/12 Block384, and NaCl/XSalsa20 HSalsa20 Block384). Highlights: Salsa20/20 Block384 61,097 gates (10,392 ANDs via triple sigma constant folding) down to AD=384 / GD=848 (4.74 AD/addition via arrival-time-aware interval-DP prefix adders); pure-{AND,XOR} Salsa20/20 State512 61,984g (10,416A) down to AD=385; Salsa20/12 37,289g (6,424A) down to AD=232; HSalsa20 58,905g (9,904A, 1 XNOR) down to AD=379. All 14 circuits have 0 NOT gates and 0 dead gates, verified over 256 bitsliced vectors with official KATs and negative mutation controls. No claim of proven global gate-count or depth optimality is made.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Salsa20",
+    "Salsa20/12",
+    "HSalsa20",
+    "XSalsa20",
+    "eSTREAM",
+    "ARX",
+    "Boolean circuits",
+    "AND-depth",
+    "multiplicative complexity",
+    "MPC",
+    "parallel-prefix adder"
+  ],
+  "version": "1.0.0"
+}

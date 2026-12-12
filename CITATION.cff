@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these Salsa20 Boolean circuits, please cite this release."
+title: "Salsa20 Boolean Circuits: Salsa20/20 (61,097 Gates, 10,392 ANDs, AD=384), Salsa20/12 & HSalsa20"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/salsa20-boolean-circuits"
